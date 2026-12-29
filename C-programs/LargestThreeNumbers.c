@@ -7,9 +7,9 @@ int main (){
     scanf("%d", &b);
     printf("Enter the 3rd number :");
     scanf("%d", &c);
-    if(a > b && a > c)
+    if(a >= b && a >= c)
     printf("%d is the largest number", a);
-    else if(b > a && b > c)
+    else if(b >= a && b >= c)
     printf("%d is the largest number",b);
     else
     printf("%d is the largest number", c);
